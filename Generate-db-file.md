@@ -19,6 +19,5 @@ Open sqlite3 with command line and execute the following commands:
 <strong>sqlite></strong> DELETE FROM alternateNames WHERE geonameid NOT IN (SELECT DISTINCT _id FROM cities);
 <strong>sqlite></strong> VACUUM;
 <strong>sqlite></strong> .save cities15000.sqlite
-<strong>sqlite></strong> .save cities15000_all_alternate_names.sqlite
 <strong>sqlite></strong> .quit
 </pre>
